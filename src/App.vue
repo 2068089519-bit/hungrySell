@@ -1,11 +1,13 @@
 <template>
-  <div>
+  <div class="app-container">
     <router-view :seller="seller" :sellerId="sellerId" keep-alive></router-view>
+    <tab-bar></tab-bar>
   </div>
 </template>
 
 <script type="text/ecmascript-6">
   import {urlParse} from 'common/js/util';
+  import tabBar from 'components/tabbar/tabbar.vue';
 
   const ERR_OK = 0;
   export default{
@@ -34,12 +36,17 @@
           }
         });
       }
+    },
+    components: {
+      'tab-bar': tabBar
     }
   };
 
 </script>
 
 <style lang="stylus" rel="stylesheet/stylus">
+  @import 'common/stylus/mixin.styl'
+
   body, html
     margin 0
     padding 0
@@ -53,4 +60,8 @@
   a
     text-decoration none
     color inherit
+
+  .app-container
+    min-height 100vh
+    padding-bottom 56px
 </style>

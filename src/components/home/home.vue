@@ -160,7 +160,7 @@
   .home
     background #f5f7fa
     min-height 100vh
-    padding-bottom 60px
+    padding-bottom 0
 
     .header-bar
       background linear-gradient(135deg, #1E88E5 0%, #2196F3 100%)
@@ -383,14 +383,14 @@
     .seller-section
       background #fff
       margin-top 10px
-      padding 16px 0
+      padding 12px 0
 
       .seller-list
         padding 0 16px
 
         .seller-card
           display flex
-          padding 12px 0
+          padding 10px 0
           border-bottom 1px solid #f0f0f0
           cursor pointer
           transition background 0.2s
@@ -402,12 +402,12 @@
             background #f9f9f9
 
           .seller-avatar
-            width 80px
-            height 80px
+            width 70px
+            height 70px
             flex-shrink 0
-            border-radius 12px
+            border-radius 10px
             overflow hidden
-            margin-right 12px
+            margin-right 10px
             box-shadow 0 2px 8px rgba(0, 0, 0, 0.1)
 
             img
@@ -422,7 +422,7 @@
             justify-content space-between
 
             .seller-name
-              font-size 16px
+              font-size 15px
               font-weight 600
               color #333
 
@@ -431,21 +431,21 @@
               align-items center
 
               .rating-score
-                font-size 14px
+                font-size 13px
                 color #FF9800
                 font-weight 600
-                margin-right 8px
+                margin-right 6px
 
               .rating-count
-                font-size 12px
+                font-size 11px
                 color #999
 
             .seller-info
-              font-size 12px
+              font-size 11px
               color #666
 
             .seller-time
-              font-size 12px
+              font-size 11px
               color #1E88E5
               font-weight 500
 </style>
