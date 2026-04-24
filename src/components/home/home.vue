@@ -253,6 +253,10 @@
 
             span
               font-size 28px
+              line-height 1
+              display inline-block
+              vertical-align middle
+              text-align center
 
           .nav-text
             font-size 13px
