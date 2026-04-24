@@ -66,6 +66,10 @@
     props: {
       seller: {
         type: Object
+      },
+      sellerId: {
+        type: [String, Number],
+        default: 1
       }
     },
     computed: {
@@ -94,22 +98,28 @@
       }
     },
     created() {
-//      console.log(this.scrollY);
-      this.$http.get('/api/goods').then((response) => {
-        response = response.body;
-        if (response.errNo === ERR_OK) {
-          this.goods = response.data;
-//          console.log(this.goods);
-//          更改data并不会立即更新dom，会添加watcher异步事件，等到空闲时在更新，$nextTick dom更新以后再执行
-          this.$nextTick(() => {
-            this._initScroll();
-            this._caculateHeight();
-          });
-        }
-      });
+      this.loadGoodsData();
       this.classMap = ['decrease', 'discount', 'special', 'invoice', 'guarantee'];
     },
+    ready() {
+      this.$watch('sellerId', () => {
+        this.loadGoodsData();
+      });
+    },
     methods: {
+      loadGoodsData() {
+        let id = this.sellerId || 1;
+        this.$http.get('/api/goods?id=' + id).then((response) => {
+          response = response.body;
+          if (response.errNo === ERR_OK) {
+            this.goods = response.data;
+            this.$nextTick(() => {
+              this._initScroll();
+              this._caculateHeight();
+            });
+          }
+        });
+      },
       selectMenu(index, event) {
         if (!event._constructed) {
           return;
@@ -176,7 +186,7 @@
     display flex
     width 100%
     position absolute
-    top 174px
+    top 258px
     bottom 46px
     overflow hidden
     .menu-wrapper

@@ -19,7 +19,7 @@ module.exports = {
   },
   dev: {
     env: require('./dev.env'),
-    port: 8686,
+    port: 8687,
     assetsSubDirectory: 'static',
     assetsPublicPath: '/',
     proxyTable: {},
