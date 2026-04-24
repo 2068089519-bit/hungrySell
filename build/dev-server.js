@@ -16,20 +16,38 @@ var proxyTable = config.dev.proxyTable;
 var app = express();
 
 var appData = require('../data.json');
-var seller = appData.seller;
-var goods = appData.goods;
+var sellers = appData.sellers;
+var goodsById = appData.goodsById;
 var ratings = appData.ratings;
+var tuanGou = appData.tuanGou;
+var hotels = appData.hotels;
+var medicines = appData.medicines;
+var selectedFoods = appData.selectedFoods;
+var welfare = appData.welfare;
 
 var apiRoutes = express.Router();
 
 apiRoutes.get('/seller', function (req, res) {
+  var id = req.query.id || 1;
+  var seller = sellers.find(function(s) {
+    return s.id == id;
+  }) || sellers[0];
   res.json({
     errNo: 0,
     data: seller
   });
 });
 
+apiRoutes.get('/sellers', function (req, res) {
+  res.json({
+    errNo: 0,
+    data: sellers
+  });
+});
+
 apiRoutes.get('/goods', function (req, res) {
+  var id = req.query.id || 1;
+  var goods = goodsById[id] || goodsById['1'] || [];
   res.json({
     errNo: 0,
     data: goods
@@ -40,6 +58,38 @@ apiRoutes.get('/ratings', function (req, res) {
   res.json({
     errNo: 0,
     data: ratings
+  });
+});
+
+apiRoutes.get('/tuangou', function (req, res) {
+  res.json({
+    errNo: 0,
+    data: tuanGou
+  });
+});
+
+apiRoutes.get('/hotels', function (req, res) {
+  res.json({
+    errNo: 0,
+    data: hotels
+  });
+});
+
+apiRoutes.get('/medicines', function (req, res) {
+  res.json({
+    errNo: 0,
+    data: medicines
+  });
+});
+
+apiRoutes.get('/home', function (req, res) {
+  res.json({
+    errNo: 0,
+    data: {
+      sellers: sellers,
+      selectedFoods: selectedFoods,
+      welfare: welfare
+    }
   });
 });
 

@@ -1,1460 +1,635 @@
 {
-  "seller": {
-    "name": "小号家常菜（世纪城）",
-    "description": "飞毛腿速运",
-    "deliveryTime": 38,
-    "score": 4.2,
-    "serviceScore": 4.1,
-    "foodScore": 4.3,
-    "rankRate": 69.2,
-    "minPrice": 20,
-    "deliveryPrice": 4,
-    "ratingCount": 24,
-    "sellCount": 90,
-    "bulletin": "小号餐饮管理有限公司是一家餐饮连锁为主的民营企业,自2010年开创第一家彭厨本味馆以来,是以经营地道本土湖湘湘菜为特色的餐厅。如果去长沙考察,几乎当地所有同行都会推荐一家餐厅——彭厨。这家店不仅生意好,经营手法也特别接地气。加盟咨询:0731-88093999。",
-    "supports": [
-      {
-        "type": 0,
-        "description": "在线支付满28减5"
-      },
-      {
-        "type": 1,
-        "description": "VC无限橙果汁全场8折"
-      },
-      {
-        "type": 2,
-        "description": "单人精彩套餐"
-      },
-      {
-        "type": 3,
-        "description": "该商家支持发票,请下单写好发票抬头"
-      },
-      {
-        "type": 4,
-        "description": "已加入“外卖保”计划,食品安全保障"
-      }
-    ],
-    "avatar": "http://p1.meituan.net/120.0/xianfu/42fa50a0980fda34afe0332787c24103343853.jpg",
-    "pics": [
-      "http://fuss10.elemecdn.com/8/71/c5cf5715740998d5040dda6e66abfjpeg.jpeg?imageView2/1/w/180/h/180",
-      "http://fuss10.elemecdn.com/b/6c/75bd250e5ba69868f3b1178afbda3jpeg.jpeg?imageView2/1/w/180/h/180",
-      "http://fuss10.elemecdn.com/f/96/3d608c5811bc2d902fc9ab9a5baa7jpeg.jpeg?imageView2/1/w/180/h/180",
-      "http://fuss10.elemecdn.com/6/ad/779f8620ff49f701cd4c58f6448b6jpeg.jpeg?imageView2/1/w/180/h/180"
-    ],
-    "infos": [
-      "该商家支持发票,请下单写好发票抬头",
-      "品类:其他菜系,包子粥店",
-      "北京市昌平区回龙观西大街龙观置业大厦底商B座102单元1340",
-      "营业时间:10:00-20:30"
-    ]
-  },
-  "goods": [
+  "sellers": [
     {
-      "name": "热销榜",
-      "type": -1,
-      "foods": [
+      "id": 1,
+      "name": "小号家常菜（世纪城）",
+      "description": "飞毛腿速运",
+      "deliveryTime": 38,
+      "score": 4.2,
+      "serviceScore": 4.1,
+      "foodScore": 4.3,
+      "rankRate": 69.2,
+      "minPrice": 20,
+      "deliveryPrice": 4,
+      "ratingCount": 24,
+      "sellCount": 90,
+      "bulletin": "小号餐饮管理有限公司是一家餐饮连锁为主的民营企业,自2010年开创第一家彭厨本味馆以来,是以经营地道本土湖湘湘菜为特色的餐厅。",
+      "supports": [
         {
-          "name": "娃娃菜炖豆腐",
-          "price": 17,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 43,
-          "rating": 92,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "菜量还可以,味道还可以",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/2d/b1eb45b305635d9dd04ddf157165fjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/2d/b1eb45b305635d9dd04ddf157165fjpeg.jpeg?imageView2/1/w/750/h/750"
+          "type": 0,
+          "description": "在线支付满28减5"
         },
         {
-          "name": "手撕包菜",
-          "price": 16,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 29,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/c6/f3bc84468820121112e79583c24efjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/c6/f3bc84468820121112e79583c24efjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "香酥黄金鱼/3条",
-          "price": 11,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 15,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/4/e7/8277a6a2ea0a2e97710290499fc41jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/4/e7/8277a6a2ea0a2e97710290499fc41jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "招牌猪肉白菜锅贴/10个",
-          "price": 17,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 101,
-          "rating": 78,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "不脆,不好吃",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/7/72/9a580c1462ca1e4d3c07e112bc035jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/7/72/9a580c1462ca1e4d3c07e112bc035jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "皮蛋瘦肉粥",
-          "price": 10,
-          "oldPrice": 12.3,
-          "description": "咸粥",
-          "sellCount": 229,
-          "rating": 100,
-          "info": "一碗皮蛋瘦肉粥，总是我到粥店时的不二之选。香浓软滑，饱腹暖心，皮蛋的Q弹与瘦肉的滑嫩伴着粥香溢于满口，让人喝这样的一碗粥也觉得心满意足",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "很喜欢的粥",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 1,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/c/cd/c12745ed8a5171e13b427dbc39401jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/c/cd/c12745ed8a5171e13b427dbc39401jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "扁豆焖面",
-          "price": 14,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 188,
-          "rating": 96,
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 1,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "info": "",
-          "icon": "http://fuss10.elemecdn.com/c/6b/29e3d29b0db63d36f7c500bca31d8jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/c/6b/29e3d29b0db63d36f7c500bca31d8jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "葱花饼",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 124,
-          "rating": 85,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "没啥味道",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 1,
-              "text": "很一般啊",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/f/28/a51e7b18751bcdf871648a23fd3b4jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/f/28/a51e7b18751bcdf871648a23fd3b4jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "牛肉馅饼",
-          "price": 14,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 114,
-          "rating": 91,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "难吃不推荐",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/b9/bcab0e8ad97758e65ae5a62b2664ejpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/b9/bcab0e8ad97758e65ae5a62b2664ejpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "南瓜粥",
-          "price": 9,
-          "oldPrice": "",
-          "description": "甜粥",
-          "sellCount": 91,
-          "rating": 100,
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/8/a6/453f65f16b1391942af11511b7a90jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/8/a6/453f65f16b1391942af11511b7a90jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "红豆薏米美肤粥",
-          "price": 12,
-          "oldPrice": "",
-          "description": "甜粥",
-          "sellCount": 86,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/22/260bd78ee6ac6051136c5447fe307jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/22/260bd78ee6ac6051136c5447fe307jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "八宝酱菜",
-          "price": 4,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 84,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "红枣山药糙米粥",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 81,
-          "rating": 91,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "糊塌子",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 80,
-          "rating": 93,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/0/05/097a2a59fd2a2292d08067e16380cjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/0/05/097a2a59fd2a2292d08067e16380cjpeg.jpeg?imageView2/1/w/750/h/750"
+          "type": 1,
+          "description": "VC无限橙果汁全场8折"
         }
+      ],
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Chinese%20restaurant%20logo%20with%20blue%20theme&image_size=square",
+      "pics": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=delicious%20Chinese%20food%20dish%20close%20up&image_size=square",
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=tasty%20soup%20bowl%20food%20photography&image_size=square"
+      ],
+      "infos": [
+        "该商家支持发票,请下单写好发票抬头",
+        "品类:其他菜系,包子粥店",
+        "北京市昌平区回龙观西大街",
+        "营业时间:10:00-20:30"
       ]
     },
     {
-      "name": "单人精彩套餐",
-      "type": 2,
-      "foods": [
+      "id": 2,
+      "name": "川味火锅城",
+      "description": "正宗川味",
+      "deliveryTime": 45,
+      "score": 4.8,
+      "serviceScore": 4.7,
+      "foodScore": 4.9,
+      "rankRate": 85.2,
+      "minPrice": 30,
+      "deliveryPrice": 5,
+      "ratingCount": 156,
+      "sellCount": 320,
+      "bulletin": "正宗四川火锅，麻辣鲜香，让您欲罢不能。精选食材，锅底一次性，吃得放心。",
+      "supports": [
         {
-          "name": "红枣山药粥套餐",
-          "price": 29,
-          "oldPrice": 36,
-          "description": "红枣山药糙米粥,素材包,爽口莴笋丝,四川泡菜或八宝酱菜,配菜可备注",
-          "sellCount": 17,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/6/72/cb844f0bb60c502c6d5c05e0bddf5jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/6/72/cb844f0bb60c502c6d5c05e0bddf5jpeg.jpeg?imageView2/1/w/750/h/750"
+          "type": 0,
+          "description": "满50减10"
+        },
+        {
+          "type": 3,
+          "description": "支持发票"
         }
+      ],
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=hotpot%20restaurant%20logo%20red%20theme&image_size=square",
+      "pics": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=sichuan%20hotpot%20with%20chili%20oil%20steam&image_size=square",
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=meat%20platter%20for%20hotpot%20fresh&image_size=square"
+      ],
+      "infos": [
+        "支持发票",
+        "品类:火锅,川菜",
+        "北京市朝阳区建国路88号",
+        "营业时间:11:00-23:00"
       ]
     },
     {
-      "name": "冰爽饮品限时特惠",
-      "type": 1,
-      "foods": [
+      "id": 3,
+      "name": "日式寿司店",
+      "description": "新鲜食材",
+      "deliveryTime": 35,
+      "score": 4.6,
+      "serviceScore": 4.5,
+      "foodScore": 4.7,
+      "rankRate": 78.5,
+      "minPrice": 25,
+      "deliveryPrice": 3,
+      "ratingCount": 89,
+      "sellCount": 210,
+      "bulletin": "正宗日式寿司，每日空运新鲜三文鱼。寿司师傅十年经验，为您呈现完美寿司。",
+      "supports": [
         {
-          "name": "VC无限橙果汁",
-          "price": 8,
-          "oldPrice": 10,
-          "description": "",
-          "sellCount": 15,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "还可以",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/e/c6/f348e811772016ae24e968238bcbfjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/e/c6/f348e811772016ae24e968238bcbfjpeg.jpeg?imageView2/1/w/750/h/750"
+          "type": 1,
+          "description": "会员专享9折"
         }
+      ],
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=japanese%20sushi%20restaurant%20logo&image_size=square",
+      "pics": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20salmon%20sushi%20platter&image_size=square",
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=japanese%20bento%20box%20meal&image_size=square"
+      ],
+      "infos": [
+        "支持在线支付",
+        "品类:日料,寿司",
+        "北京市海淀区中关村大街",
+        "营业时间:10:30-21:30"
       ]
     },
     {
-      "name": "精选热菜",
-      "type": -1,
-      "foods": [
+      "id": 4,
+      "name": "意大利披萨",
+      "description": "手工现做",
+      "deliveryTime": 40,
+      "score": 4.5,
+      "serviceScore": 4.4,
+      "foodScore": 4.6,
+      "rankRate": 72.3,
+      "minPrice": 35,
+      "deliveryPrice": 6,
+      "ratingCount": 67,
+      "sellCount": 180,
+      "bulletin": "意大利进口烤箱，手工揉面，新鲜芝士。正宗那不勒斯风味披萨。",
+      "supports": [
         {
-          "name": "娃娃菜炖豆腐",
-          "price": 17,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 43,
-          "rating": 92,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "菜量还可以,味道还可以",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/2d/b1eb45b305635d9dd04ddf157165fjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/2d/b1eb45b305635d9dd04ddf157165fjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "手撕包菜",
-          "price": 16,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 29,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/c6/f3bc84468820121112e79583c24efjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/c6/f3bc84468820121112e79583c24efjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "香酥黄金鱼/3条",
-          "price": 11,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 15,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/4/e7/8277a6a2ea0a2e97710290499fc41jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/4/e7/8277a6a2ea0a2e97710290499fc41jpeg.jpeg?imageView2/1/w/750/h/750"
+          "type": 4,
+          "description": "已加入外卖保"
         }
-      ]
-    },
-    {
-      "name": "爽口凉菜",
-      "type": -1,
-      "foods": [
-        {
-          "name": "八宝酱菜",
-          "price": 4,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 84,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "拍黄瓜",
-          "price": 9,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 28,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/6/54/f654985b4e185f06eb07f8fa2b2e8jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/6/54/f654985b4e185f06eb07f8fa2b2e8jpeg.jpeg?imageView2/1/w/750/h/750"
-        }
-      ]
-    },
-    {
-      "name": "精选套餐",
-      "type": -1,
-      "foods": [
-        {
-          "name": "红豆薏米粥套餐",
-          "price": 37,
-          "oldPrice": "",
-          "description": "红豆薏米粥,三鲜干蒸烧卖,拍黄瓜",
-          "sellCount": 3,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/f/49/27f26ed00c025b2200a9ccbb7e67ejpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/f/49/27f26ed00c025b2200a9ccbb7e67ejpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "皮蛋瘦肉粥套餐",
-          "price": 31,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 12,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/8/96/f444a8087f0e940ef264617f9d98ajpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/8/96/f444a8087f0e940ef264617f9d98ajpeg.jpeg?imageView2/1/w/750/h/750"
-        }
-      ]
-    },
-    {
-      "name": "果拼果汁",
-      "type": -1,
-      "foods": [
-        {
-          "name": "蜜瓜圣女萝莉杯",
-          "price": 6,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 1,
-          "rating": "",
-          "info": "",
-          "ratings": [],
-          "icon": "http://fuss10.elemecdn.com/b/5f/b3b04c259d5ec9fa52e1856ee50dajpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/b/5f/b3b04c259d5ec9fa52e1856ee50dajpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "加多宝",
-          "price": 6,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 7,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/b/9f/5e6c99c593cf65229225c5661bcdejpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/b/9f/5e6c99c593cf65229225c5661bcdejpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "VC无限橙果汁",
-          "price": 8,
-          "oldPrice": 10,
-          "description": "",
-          "sellCount": 15,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "还可以",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/e/c6/f348e811772016ae24e968238bcbfjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/e/c6/f348e811772016ae24e968238bcbfjpeg.jpeg?imageView2/1/w/750/h/750"
-        }
-      ]
-    },
-    {
-      "name": "小吃主食",
-      "type": -1,
-      "foods": [
-        {
-          "name": "扁豆焖面",
-          "price": 14,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 188,
-          "rating": 96,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 1,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/c/6b/29e3d29b0db63d36f7c500bca31d8jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/c/6b/29e3d29b0db63d36f7c500bca31d8jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "葱花饼",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 124,
-          "rating": 85,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "没啥味道",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 1,
-              "text": "很一般啊",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/f/28/a51e7b18751bcdf871648a23fd3b4jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/f/28/a51e7b18751bcdf871648a23fd3b4jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "牛肉馅饼",
-          "price": 14,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 114,
-          "rating": 91,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "难吃不推荐",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/b9/bcab0e8ad97758e65ae5a62b2664ejpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/b9/bcab0e8ad97758e65ae5a62b2664ejpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "招牌猪肉白菜锅贴/10个",
-          "price": 17,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 101,
-          "rating": 78,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 1,
-              "text": "不脆,不好吃",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/7/72/9a580c1462ca1e4d3c07e112bc035jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/7/72/9a580c1462ca1e4d3c07e112bc035jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "糊塌子",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 80,
-          "rating": 93,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/0/05/097a2a59fd2a2292d08067e16380cjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/0/05/097a2a59fd2a2292d08067e16380cjpeg.jpeg?imageView2/1/w/750/h/750"
-        }
-      ]
-    },
-    {
-      "name": "特色粥品",
-      "type": -1,
-      "foods": [
-        {
-          "name": "皮蛋瘦肉粥",
-          "price": 10,
-          "oldPrice": "",
-          "description": "咸粥",
-          "sellCount": 229,
-          "rating": 100,
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "很喜欢的粥",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 1,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/c/cd/c12745ed8a5171e13b427dbc39401jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/c/cd/c12745ed8a5171e13b427dbc39401jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "南瓜粥",
-          "price": 9,
-          "oldPrice": "",
-          "description": "甜粥",
-          "sellCount": 91,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/8/a6/453f65f16b1391942af11511b7a90jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/8/a6/453f65f16b1391942af11511b7a90jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "红豆薏米美肤粥",
-          "price": 12,
-          "oldPrice": "",
-          "description": "甜粥",
-          "sellCount": 86,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/d/22/260bd78ee6ac6051136c5447fe307jpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/d/22/260bd78ee6ac6051136c5447fe307jpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "红枣山药糙米粥",
-          "price": 10,
-          "oldPrice": "",
-          "description": "",
-          "sellCount": 81,
-          "rating": 91,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/9/b5/469d8854f9a3a03797933fd01398bjpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "鲜蔬菌菇粥",
-          "price": 11,
-          "oldPrice": "",
-          "description": "咸粥",
-          "sellCount": 56,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": ""
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/e/a3/5317c68dd618929b6ac05804e429ajpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/e/a3/5317c68dd618929b6ac05804e429ajpeg.jpeg?imageView2/1/w/750/h/750"
-        },
-        {
-          "name": "田园蔬菜粥",
-          "price": 10,
-          "oldPrice": "",
-          "description": "咸粥",
-          "sellCount": 33,
-          "rating": 100,
-          "info": "",
-          "ratings": [
-            {
-              "username": "3******c",
-              "rateTime": 1469281964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "2******3",
-              "rateTime": 1469271264000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            },
-            {
-              "username": "3******b",
-              "rateTime": 1469261964000,
-              "rateType": 0,
-              "text": "",
-              "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png"
-            }
-          ],
-          "icon": "http://fuss10.elemecdn.com/a/94/7371083792c19df00e546b29e344cjpeg.jpeg?imageView2/1/w/114/h/114",
-          "image": "http://fuss10.elemecdn.com/a/94/7371083792c19df00e546b29e344cjpeg.jpeg?imageView2/1/w/750/h/750"
-        }
+      ],
+      "avatar": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=italian%20pizza%20restaurant%20logo&image_size=square",
+      "pics": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=wood%20fired%20margherita%20pizza&image_size=square",
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=pizza%20slice%20with%20melted%20cheese&image_size=square"
+      ],
+      "infos": [
+        "支持货到付款",
+        "品类:西餐,披萨",
+        "北京市东城区王府井大街",
+        "营业时间:10:00-22:00"
       ]
     }
   ],
-  "ratings": [
+  "goodsById": {
+    "1": [
+      {
+        "name": "热销榜",
+        "type": -1,
+        "foods": [
+          {
+            "name": "娃娃菜炖豆腐",
+            "price": 17,
+            "oldPrice": "",
+            "description": "营养健康",
+            "sellCount": 43,
+            "rating": 92,
+            "info": "精选娃娃菜与嫩豆腐，慢火炖煮，汤鲜味美",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20cabbage%20tofu%20soup%20bowl&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20cabbage%20tofu%20soup%20bowl&image_size=square"
+          },
+          {
+            "name": "手撕包菜",
+            "price": 16,
+            "oldPrice": "",
+            "description": "酸辣可口",
+            "sellCount": 29,
+            "rating": 100,
+            "info": "新鲜包菜，大火快炒，酸辣开胃",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=stir%20fried%20cabbage%20chinese%20style&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=stir%20fried%20cabbage%20chinese%20style&image_size=square"
+          },
+          {
+            "name": "皮蛋瘦肉粥",
+            "price": 10,
+            "oldPrice": 12.3,
+            "description": "咸粥",
+            "sellCount": 229,
+            "rating": 100,
+            "info": "一碗皮蛋瘦肉粥，总是我到粥店时的不二之选。香浓软滑，饱腹暖心",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=century%20egg%20porridge%20congee%20bowl&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=century%20egg%20porridge%20congee%20bowl&image_size=square"
+          }
+        ]
+      },
+      {
+        "name": "精选热菜",
+        "type": -1,
+        "foods": [
+          {
+            "name": "香酥黄金鱼",
+            "price": 11,
+            "oldPrice": "",
+            "description": "外酥里嫩",
+            "sellCount": 15,
+            "rating": 100,
+            "info": "新鲜小鱼，裹粉油炸，外酥里嫩",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=crispy%20fried%20fish%20golden%20color&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=crispy%20fried%20fish%20golden%20color&image_size=square"
+          },
+          {
+            "name": "招牌猪肉白菜锅贴",
+            "price": 17,
+            "oldPrice": "",
+            "description": "10个装",
+            "sellCount": 101,
+            "rating": 78,
+            "info": "手工包制，底部煎至金黄酥脆",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20potstickers%20fried%20dumplings&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20potstickers%20fried%20dumplings&image_size=square"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "name": "招牌锅底",
+        "type": -1,
+        "foods": [
+          {
+            "name": "经典红汤锅底",
+            "price": 38,
+            "oldPrice": "",
+            "description": "麻辣鲜香",
+            "sellCount": 289,
+            "rating": 98,
+            "info": "正宗重庆火锅底料，麻辣鲜香，让您欲罢不能",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spicy%20hotpot%20soup%20base%20red%20color&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spicy%20hotpot%20soup%20base%20red%20color&image_size=square"
+          },
+          {
+            "name": "鸳鸯锅底",
+            "price": 48,
+            "oldPrice": "",
+            "description": "一辣一鲜",
+            "sellCount": 156,
+            "rating": 96,
+            "info": "一边麻辣红汤，一边鲜香骨汤，满足不同口味",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=yuanyang%20hotpot%20double%20flavor%20broth&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=yuanyang%20hotpot%20double%20flavor%20broth&image_size=square"
+          }
+        ]
+      },
+      {
+        "name": "精选肉类",
+        "type": -1,
+        "foods": [
+          {
+            "name": "精品肥牛",
+            "price": 45,
+            "oldPrice": 55,
+            "description": "澳洲进口",
+            "sellCount": 320,
+            "rating": 99,
+            "info": "澳洲进口肥牛，肥瘦相间，口感鲜嫩",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=premium%20beef%20slices%20hotpot&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=premium%20beef%20slices%20hotpot&image_size=square"
+          },
+          {
+            "name": "鲜毛肚",
+            "price": 38,
+            "oldPrice": "",
+            "description": "七上八下",
+            "sellCount": 280,
+            "rating": 97,
+            "info": "新鲜毛肚，脆嫩爽口，七上八下即可食用",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20tripe%20slices%20hotpot&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20tripe%20slices%20hotpot&image_size=square"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "name": "招牌寿司",
+        "type": -1,
+        "foods": [
+          {
+            "name": "三文鱼刺身",
+            "price": 68,
+            "oldPrice": "",
+            "description": "新鲜空运",
+            "sellCount": 120,
+            "rating": 98,
+            "info": "每日挪威空运新鲜三文鱼，肉质鲜嫩肥美",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20salmon%20sashimi%20slices&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20salmon%20sashimi%20slices&image_size=square"
+          },
+          {
+            "name": "金枪鱼寿司",
+            "price": 45,
+            "oldPrice": 52,
+            "description": "手握寿司",
+            "sellCount": 98,
+            "rating": 95,
+            "info": "蓝鳍金枪鱼，师傅亲手握制，传统工艺",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=tuna%20nigiri%20sushi%20japanese&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=tuna%20nigiri%20sushi%20japanese&image_size=square"
+          }
+        ]
+      },
+      {
+        "name": "寿司拼盘",
+        "type": -1,
+        "foods": [
+          {
+            "name": "特选寿司拼盘",
+            "price": 128,
+            "oldPrice": 158,
+            "description": "8种口味",
+            "sellCount": 85,
+            "rating": 97,
+            "info": "包含三文鱼、金枪鱼、北极贝、甜虾等8种精选寿司",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=premium%20sushi%20platter%20assorted&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=premium%20sushi%20platter%20assorted&image_size=square"
+          },
+          {
+            "name": "鳗鱼饭套餐",
+            "price": 88,
+            "oldPrice": "",
+            "description": "蒲烧鳗鱼",
+            "sellCount": 72,
+            "rating": 96,
+            "info": "精选活鳗，炭火现烤，酱汁浓郁，配味增汤",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=unadon%20eel%20rice%20bowl%20japanese&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=unadon%20eel%20rice%20bowl%20japanese&image_size=square"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "name": "经典披萨",
+        "type": -1,
+        "foods": [
+          {
+            "name": "玛格丽特披萨",
+            "price": 58,
+            "oldPrice": 68,
+            "description": "经典风味",
+            "sellCount": 210,
+            "rating": 96,
+            "info": "经典意式披萨，新鲜番茄、马苏里拉芝士、罗勒叶",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=margherita%20pizza%20italian%20classic&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=margherita%20pizza%20italian%20classic&image_size=square"
+          },
+          {
+            "name": "意大利辣香肠披萨",
+            "price": 68,
+            "oldPrice": "",
+            "description": "辣味十足",
+            "sellCount": 180,
+            "rating": 95,
+            "info": "意式辣香肠，配上特制番茄酱，辣味十足",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=pepperoni%20pizza%20melted%20cheese&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=pepperoni%20pizza%20melted%20cheese&image_size=square"
+          }
+        ]
+      },
+      {
+        "name": "特色意面",
+        "type": -1,
+        "foods": [
+          {
+            "name": "奶油培根意面",
+            "price": 42,
+            "oldPrice": "",
+            "description": "奶香浓郁",
+            "sellCount": 150,
+            "rating": 94,
+            "info": "经典奶油培根意面，奶香浓郁，培根酥脆",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=creamy%20bacon%20spaghetti%20carbonara&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=creamy%20bacon%20spaghetti%20carbonara&image_size=square"
+          },
+          {
+            "name": "番茄肉酱意面",
+            "price": 38,
+            "oldPrice": 42,
+            "description": "经典意式",
+            "sellCount": 190,
+            "rating": 96,
+            "info": "意大利进口番茄，慢炖牛肉酱，经典味道",
+            "icon": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spaghetti%20bolognese%20meat%20sauce&image_size=square",
+            "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=spaghetti%20bolognese%20meat%20sauce&image_size=square"
+          }
+        ]
+      }
+    ]
+  },
+  "tuanGou": [
     {
-      "username": "3******c",
-      "rateTime": 1469281964000,
-      "deliveryTime": 30,
-      "score": 5,
-      "rateType": 0,
-      "text": "不错,粥很好喝,我经常吃这一家,非常赞,以后也会常来吃,强烈推荐.",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": [
-        "南瓜粥",
-        "皮蛋瘦肉粥",
-        "扁豆焖面",
-        "娃娃菜炖豆腐",
-        "牛肉馅饼"
-      ]
+      "id": 1,
+      "name": "双人火锅套餐",
+      "price": 128,
+      "oldPrice": 188,
+      "description": "包含鸳鸯锅底、精品肥牛、鲜毛肚、蔬菜拼盘、饮料2杯",
+      "sellCount": 456,
+      "rating": 4.8,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=couple%20hotpot%20set%20meal%20deal&image_size=square",
+      "seller": "川味火锅城"
     },
     {
-      "username": "2******3",
-      "rateTime": 1469271264000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "deliveryTime": "",
-      "text": "服务态度不错",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": [
-        "扁豆焖面"
-      ]
+      "id": 2,
+      "name": "寿司双人套餐",
+      "price": 158,
+      "oldPrice": 228,
+      "description": "三文鱼刺身、特选寿司拼盘、鳗鱼饭、味增汤2份",
+      "sellCount": 320,
+      "rating": 4.7,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=sushi%20couple%20set%20meal%20japanese&image_size=square",
+      "seller": "日式寿司店"
     },
     {
-      "username": "3******b",
-      "rateTime": 1469261964000,
-      "score": 3,
-      "rateType": 1,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 3,
+      "name": "披萨双人套餐",
+      "price": 98,
+      "oldPrice": 148,
+      "description": "玛格丽特披萨10寸、奶油培根意面、饮料2杯",
+      "sellCount": 520,
+      "rating": 4.6,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=pizza%20couple%20set%20meal%20italian&image_size=square",
+      "seller": "意大利披萨"
     },
     {
-      "username": "1******c",
-      "rateTime": 1469261864000,
-      "deliveryTime": 20,
-      "score": 5,
-      "rateType": 0,
-      "text": "良心店铺",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 4,
+      "name": "家庭聚餐套餐",
+      "price": 268,
+      "oldPrice": 368,
+      "description": "4-6人套餐，包含招牌菜8道、主食2份、饮料6杯",
+      "sellCount": 180,
+      "rating": 4.9,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=family%20dining%20set%20meal%20chinese%20food&image_size=square",
+      "seller": "小号家常菜"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "北京王府井希尔顿酒店",
+      "price": 1288,
+      "oldPrice": 1588,
+      "description": "豪华双人房，含双早，免费WiFi，健身房，游泳池",
+      "location": "北京市东城区王府井东街8号",
+      "rating": 4.9,
+      "distance": "2.5km",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=luxury%20hotel%20exterior%20modern%20building&image_size=square"
     },
     {
-      "username": "2******d",
-      "rateTime": 1469251264000,
-      "deliveryTime": 10,
-      "score": 4,
-      "rateType": 0,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 2,
+      "name": "中关村皇冠假日酒店",
+      "price": 888,
+      "oldPrice": 1088,
+      "description": "商务大床房，含单早，免费健身房，商务中心",
+      "location": "北京市海淀区中关村大街100号",
+      "rating": 4.7,
+      "distance": "3.2km",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=business%20hotel%20lobby%20interior%20elegant&image_size=square"
     },
     {
-      "username": "9******0",
-      "rateTime": 1469241964000,
-      "deliveryTime": 70,
-      "score": 1,
-      "rateType": 1,
-      "text": "送货速度蜗牛一样",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 3,
+      "name": "如家快捷酒店",
+      "price": 268,
+      "oldPrice": 328,
+      "description": "标准双人房，免费WiFi，24小时热水",
+      "location": "北京市朝阳区建国路66号",
+      "rating": 4.3,
+      "distance": "1.8km",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=budget%20hotel%20room%20clean%20comfortable&image_size=square"
     },
     {
-      "username": "d******c",
-      "rateTime": 1469231964000,
-      "deliveryTime": 30,
-      "score": 5,
-      "rateType": 0,
-      "text": "很喜欢的粥店",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 4,
+      "name": "万豪国际酒店",
+      "price": 1688,
+      "oldPrice": 1988,
+      "description": "行政套房，含行政酒廊权限，免费接送服务",
+      "location": "北京市建国门外大街1号",
+      "rating": 4.9,
+      "distance": "5.0km",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=five%20star%20luxury%20hotel%20suite%20bedroom&image_size=square"
+    }
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "name": "复方感冒灵颗粒",
+      "price": 28,
+      "oldPrice": 35,
+      "description": "用于感冒引起的头痛、发热、鼻塞、流涕、咽痛等",
+      "category": "感冒发烧",
+      "rating": 4.8,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20herbal%20medicine%20granules%20package&image_size=square"
     },
     {
-      "username": "2******3",
-      "rateTime": 1469221264000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "量给的还可以",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 2,
+      "name": "布洛芬缓释胶囊",
+      "price": 18,
+      "oldPrice": 25,
+      "description": "用于缓解轻至中度疼痛，如头痛、关节痛、偏头痛、牙痛",
+      "category": "止痛镇痛",
+      "rating": 4.7,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=medicine%20capsules%20blister%20pack%20blue&image_size=square"
     },
     {
-      "username": "3******8",
-      "rateTime": 1469211964000,
-      "deliveryTime": "",
-      "score": 3,
-      "rateType": 1,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 3,
+      "name": "健胃消食片",
+      "price": 15,
+      "oldPrice": 20,
+      "description": "健胃消食。用于脾胃虚弱所致的食积，消化不良",
+      "category": "肠胃用药",
+      "rating": 4.6,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=digestive%20tablets%20medicine%20bottle&image_size=square"
     },
     {
-      "username": "a******a",
-      "rateTime": 1469201964000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "孩子喜欢吃这家",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": [
-        "南瓜粥"
-      ]
+      "id": 4,
+      "name": "维生素C泡腾片",
+      "price": 32,
+      "oldPrice": 45,
+      "description": "补充维生素C，增强免疫力，预防感冒",
+      "category": "维生素",
+      "rating": 4.9,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=vitamin%20c%20effervescent%20tablets%20tube&image_size=square"
     },
     {
-      "username": "3******3",
-      "rateTime": 1469191264000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "粥挺好吃的",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 5,
+      "name": "创可贴",
+      "price": 8,
+      "oldPrice": 12,
+      "description": "用于小创伤、擦伤等患处的止血和护创",
+      "category": "外用药",
+      "rating": 4.5,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=adhesive%20bandages%20plasters%20box&image_size=square"
     },
     {
-      "username": "t******b",
-      "rateTime": 1469181964000,
-      "deliveryTime": "",
-      "score": 3,
-      "rateType": 1,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 6,
+      "name": "板蓝根颗粒",
+      "price": 12,
+      "oldPrice": 18,
+      "description": "清热解毒，凉血利咽。用于肺胃热盛所致的咽喉肿痛",
+      "category": "感冒发烧",
+      "rating": 4.7,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20herbal%20tea%20granules%20isatis&image_size=square"
+    }
+  ],
+  "selectedFoods": [
+    {
+      "id": 1,
+      "name": "皮蛋瘦肉粥",
+      "price": 10,
+      "oldPrice": 12.3,
+      "description": "咸粥",
+      "seller": "小号家常菜",
+      "sellerId": 1,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=century%20egg%20porridge%20congee%20bowl&image_size=square"
     },
     {
-      "username": "f******c",
-      "rateTime": 1469171964000,
-      "deliveryTime": 15,
-      "score": 5,
-      "rateType": 0,
-      "text": "送货速度很快",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 2,
+      "name": "招牌猪肉白菜锅贴",
+      "price": 17,
+      "oldPrice": "",
+      "description": "10个装",
+      "seller": "小号家常菜",
+      "sellerId": 1,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=chinese%20potstickers%20fried%20dumplings&image_size=square"
     },
     {
-      "username": "k******3",
-      "rateTime": 1469161264000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 3,
+      "name": "精品肥牛",
+      "price": 45,
+      "oldPrice": 55,
+      "description": "澳洲进口",
+      "seller": "川味火锅城",
+      "sellerId": 2,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=premium%20beef%20slices%20hotpot&image_size=square"
     },
     {
-      "username": "u******b",
-      "rateTime": 1469151964000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "下雨天给快递小哥点个赞",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 4,
+      "name": "三文鱼刺身",
+      "price": 68,
+      "oldPrice": "",
+      "description": "新鲜空运",
+      "seller": "日式寿司店",
+      "sellerId": 3,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20salmon%20sashimi%20slices&image_size=square"
     },
     {
-      "username": "s******c",
-      "rateTime": 1469141964000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "好",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 5,
+      "name": "玛格丽特披萨",
+      "price": 58,
+      "oldPrice": 68,
+      "description": "经典风味",
+      "seller": "意大利披萨",
+      "sellerId": 4,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=margherita%20pizza%20italian%20classic&image_size=square"
     },
     {
-      "username": "z******3",
-      "rateTime": 1469131264000,
-      "deliveryTime": "",
-      "score": 5,
-      "rateType": 0,
-      "text": "吃了还想再吃",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 6,
+      "name": "鲜毛肚",
+      "price": 38,
+      "oldPrice": "",
+      "description": "七上八下",
+      "seller": "川味火锅城",
+      "sellerId": 2,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=fresh%20tripe%20slices%20hotpot&image_size=square"
+    }
+  ],
+  "welfare": [
+    {
+      "id": 1,
+      "title": "新用户专享",
+      "description": "首单立减20元",
+      "price": 0,
+      "value": 20,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=new%20user%20welcome%20gift%20icon%20blue&image_size=square"
     },
     {
-      "username": "n******b",
-      "rateTime": 1469121964000,
-      "deliveryTime": "",
-      "score": 3,
-      "rateType": 1,
-      "text": "发票开的不对",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 2,
+      "title": "满减优惠",
+      "description": "满50减10",
+      "price": 0,
+      "value": 10,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=discount%20coupon%20voucher%20icon%20red&image_size=square"
     },
     {
-      "username": "m******c",
-      "rateTime": 1469111964000,
-      "deliveryTime": 30,
-      "score": 5,
-      "rateType": 0,
-      "text": "好吃",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 3,
+      "title": "限时秒杀",
+      "description": "精选美食5折起",
+      "price": 0,
+      "value": 50,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=flash%20sale%20lightning%20icon%20yellow&image_size=square"
     },
     {
-      "username": "l******3",
-      "rateTime": 1469101264000,
-      "deliveryTime": 40,
-      "score": 5,
-      "rateType": 0,
-      "text": "还不错吧",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
-    },
-    {
-      "username": "3******o",
-      "rateTime": 1469091964000,
-      "deliveryTime": "",
-      "score": 2,
-      "rateType": 1,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
-    },
-    {
-      "username": "3******p",
-      "rateTime": 1469081964000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "很喜欢的粥",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
-    },
-    {
-      "username": "o******k",
-      "rateTime": 1469071264000,
-      "deliveryTime": "",
-      "score": 5,
-      "rateType": 0,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
-    },
-    {
-      "username": "k******b",
-      "rateTime": 1469061964000,
-      "deliveryTime": "",
-      "score": 4,
-      "rateType": 0,
-      "text": "",
-      "avatar": "http://static.galileo.xiaojukeji.com/static/tms/default_header.png",
-      "recommend": []
+      "id": 4,
+      "title": "会员专享",
+      "description": "会员额外9折",
+      "price": 0,
+      "value": 10,
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=vip%20member%20crown%20icon%20gold&image_size=square"
     }
   ]
 }
